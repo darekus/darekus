@@ -5,7 +5,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/darekus/darekus/main/assets/header.svg" width="100%" alt="Renan Roberto - Designer, Programador, Game Developer, Automações"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=60&lines=Ol%C3%A1%2C+eu+sou+o+Renan+Roberto;Transformo+ideias+em+interfaces+incr%C3%ADveis;Crio+jogos%2C+sites+e+sistemas+completos;Automatizo+o+que+for+repetitivo;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
